@@ -5,7 +5,7 @@
 		{ href: '#hero', label: 'Home' },
 		{ href: '#about', label: 'About' },
 		{ href: '#projects', label: 'Projects' },
-		{ href: 'https://pixeldump.github.io/pixel-dump', label: 'Blog', target: '_blank' },
+		{ href: 'https://allhingeslost.github.io', label: 'Blog', target: '_blank' },
 		{ href: '#contact', label: 'Contact' }
 	];
 

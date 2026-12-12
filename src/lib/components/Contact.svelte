@@ -1,8 +1,8 @@
 <script lang="ts">
 	const channels = [
 		{ label: 'Email', value: 'm.arkamfahry@gmail.com', href: 'mailto:m.arkamfahry@gmail.com' },
-		{ label: 'GitHub', value: 'github.com/pixeldump', href: 'https://github.com/pixeldump' },
-		{ label: 'Twitter / X', value: '@pixeldumpdev', href: 'https://x.com/pixeldumpdev' }
+		{ label: 'GitHub', value: 'github.com/allhingeslost', href: 'https://github.com/allhingeslost' },
+		{ label: 'Twitter / X', value: '@allhingeslost', href: 'https://x.com/allhingeslost' }
 	];
 </script>
 
