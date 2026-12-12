@@ -6,7 +6,7 @@
 </script>
 
 <svelte:head>
-	<title>PixelDump</title>
+	<title>PixelOre</title>
 	<link rel="icon" href={favicon} />
 </svelte:head>
 {@render children()}
