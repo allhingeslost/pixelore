@@ -11,19 +11,19 @@
 
 	const projects: Project[] = [
 		{
-			name: 'Pixel Core',
+			name: 'PixelOre',
 			description: 'The site you are browsing right now, an anti-portfolio of everything I have not built.',
 			stack: ['Svelte', 'Typescript', 'Tailwind'],
-			file: 'pixel-core.svelte',
+			file: 'pixelore.svelte',
 			accent: 'text-syn-green',
 			dot: 'bg-syn-green'
 		},
 		{
-			name: 'Pixel Dump',
+			name: 'AllHingestLost',
 			description:
 				'A technical and satirical blog, every brain dump I have written, strewn across a knowledge garden of everything I know.',
 			stack: ['Obsidian', 'Quartz'],
-			file: 'pixel-dump.md',
+			file: 'allhingeslost.md',
 			accent: 'text-syn-purple',
 			dot: 'bg-syn-purple'
 		},
